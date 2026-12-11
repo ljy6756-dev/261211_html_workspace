@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+        input 속성
+        모든 태그는 자신의 속성값을 가지고 있음.
+        name="" id="" value="" 속성명="값" 속성명
+        name / value : 서버로 데이터를 전송할 때 변수명 : 값
+        id : html 파일 안에서 중복 불가능한 태그 구분자 => js / css 태그를 구분하는 용도
+          id가 겹쳐도 에러는 안남. 작동을 안할 수 있음. 1개만 사용가능
+        class : js, css 태그를 구분하는 용도 중복가능 / 같은 클래스를 가진 한 묶음
+           여러개 사용 가능
+        class="abc a b c" => 4개의 클래스를 가짐
+
+        readinly : 읽기전용, 서버로 값을 보냄.
+        disabled : 비활성화, 서버로 데이터를 보내지 않음.
+        required : 필수
+    -->
+
+    <form action="">
+        <input type="text" name="a" value="name" required> <br>
+        <input type="text" name="b" value="age" readonly> <br>
+        <input type="text" name="c" value="dis" disabled> <br>
+        <input type="text" name="d" value="d" placeholder="test"> <br>
+
+        <textarea name="content" rows="10" cols="30">
+            여기에 값을 넣으면.... (앞쪽 공백 인지)
+        </textarea>
+        <br>
+        <small>
+            작은글씨 주의문구 욕설비방금지 자동 삭제됩니다.</small><br>
+        <pre>
+            pre 태그입니다.
+            (앞쪽 공백 인지)
+        </pre>
+        <button type="submit">submit</button>
+
+
+
+    </form>
+</body>
+</html>
